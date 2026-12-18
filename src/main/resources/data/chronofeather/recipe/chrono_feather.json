@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "EFE",
+    " R "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "E": "minecraft:ender_pearl",
+    "F": "minecraft:feather",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "chronofeather:chrono_feather",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "item.chronofeather.chrono_feather": "Chrono Feather",
+  "message.chronofeather.saved": "§bReturn point saved!",
+  "message.chronofeather.no_point": "§cSave a point first (Shift + RMB)!",
+  "message.chronofeather.wrong_dimension": "§cThe saved point is in another dimension!",
+  "message.chronofeather.returned": "§dRewound back in time!"
+}

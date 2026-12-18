@@ -1,0 +1,7 @@
+{
+  "item.chronofeather.chrono_feather": "Перо Времени",
+  "message.chronofeather.saved": "§bТочка возврата сохранена!",
+  "message.chronofeather.no_point": "§cСначала сохрани точку (Shift + ПКМ)!",
+  "message.chronofeather.wrong_dimension": "§cТочка находится в другом измерении!",
+  "message.chronofeather.returned": "§dВы вернулись во времени!"
+}
